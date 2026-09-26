@@ -1,0 +1,4 @@
+- [x] Update `AppConfig` in `lib/core/constants.dart` for emulator support
+- [x] Add enhanced logging to `AIService` in `lib/ai_service.dart`
+- [x] Add request logging to `main.py` in `ai_server/`
+- [x] Verify connection logic

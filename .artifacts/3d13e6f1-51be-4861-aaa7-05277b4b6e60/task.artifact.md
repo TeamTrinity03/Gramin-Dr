@@ -1,0 +1,16 @@
+- `[/]` Centralize Global Bilingual Support
+    - `[ ]` Update `LanguageProvider` with master translation map
+    - `[ ]` Refactor `WelcomePage` and `LoginScreen`
+    - `[ ]` Refactor `UserHomeScreen` and `AshaHomeScreen`
+    - `[ ]` Refactor `ProfileView` and `HistoryPage`
+- `[ ]` Implement Controlled AI Flow
+    - `[ ]` Add `customPrompt` support in `AIService`
+    - `[ ]` Create `ImagePromptView` or Dialog
+    - `[ ]` Update `_handleImageSource` in home screens
+- `[ ]` Integrate Text-to-Speech (Voice)
+    - `[ ]` Implement/Update `TtsService`
+    - `[ ]` Add automatic readout in `AiChatWidget`
+    - `[ ]` Add manual replay button in `AiChatWidget`
+- `[ ]` Global UI Polish & Overflow Fixes
+    - `[ ]` Ensure keyboard resilience with `SingleChildScrollView`
+- `[ ]` Verification & Final Walkthrough
